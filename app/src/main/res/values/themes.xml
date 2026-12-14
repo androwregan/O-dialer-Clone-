@@ -1,0 +1,20 @@
+<resources>
+    <style name="Theme.ODialerClone" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/odialer_green</item>
+        <item name="colorPrimaryVariant">@color/odialer_green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/odialer_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="DialpadKeyStyle" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/odialer_text</item>
+        <item name="backgroundTint">@color/odialer_key_bg</item>
+        <item name="cornerRadius">32dp</item>
+    </style>
+</resources>

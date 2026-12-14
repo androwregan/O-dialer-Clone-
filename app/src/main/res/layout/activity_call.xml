@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/odialer_call_bg"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvCallerName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:text="Caller"
+        android:textColor="@color/white"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvCallerNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textColor="#94A3B8"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvCallStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="Calling..."
+        android:textColor="@color/odialer_green"
+        android:textSize="18sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Incoming Call Controls -->
+    <LinearLayout
+        android:id="@+id/incomingControls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDecline"
+            android:layout_width="130dp"
+            android:layout_height="56dp"
+            android:layout_marginEnd="24dp"
+            android:text="Decline"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/odialer_red"
+            app:cornerRadius="28dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAnswer"
+            android:layout_width="130dp"
+            android:layout_height="56dp"
+            android:text="Answer"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/odialer_green"
+            app:cornerRadius="28dp" />
+    </LinearLayout>
+
+    <!-- Active Call Controls -->
+    <LinearLayout
+        android:id="@+id/activeControls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMute"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Mute"
+                android:textColor="@color/white"
+                app:backgroundTint="#1E293B"
+                app:cornerRadius="16dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSpeaker"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Speaker"
+                android:textColor="@color/white"
+                app:backgroundTint="#1E293B"
+                app:cornerRadius="16dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="28dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnHold"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Hold"
+                android:textColor="@color/white"
+                app:backgroundTint="#1E293B"
+                app:cornerRadius="16dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRecord"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Record"
+                android:textColor="@color/white"
+                app:backgroundTint="#1E293B"
+                app:cornerRadius="16dp" />
+        </LinearLayout>
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btnEndCall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="End Call"
+            android:src="@drawable/ic_call_end"
+            app:backgroundTint="@color/odialer_red"
+            app:tint="@color/white" />
+    </LinearLayout>
+</LinearLayout>

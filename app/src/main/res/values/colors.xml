@@ -1,0 +1,13 @@
+<resources>
+    <color name="odialer_green">#16A34A</color>
+    <color name="odialer_green_dark">#15803D</color>
+    <color name="odialer_blue">#2563EB</color>
+    <color name="odialer_red">#DC2626</color>
+    <color name="odialer_bg">#F8FAFC</color>
+    <color name="odialer_surface">#FFFFFF</color>
+    <color name="odialer_text">#0F172A</color>
+    <color name="odialer_subtext">#64748B</color>
+    <color name="odialer_key_bg">#F1F5F9</color>
+    <color name="odialer_call_bg">#0F172A</color>
+    <color name="white">#FFFFFF</color>
+</resources>
